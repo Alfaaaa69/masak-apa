@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saran | Masak Apa?</title>
+  <meta name="description" content="Kirim saran resep atau masukan untuk situs Masak Apa?.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="situs">
+    <div class="wadah bar">
+      <a class="logo" href="index.html">Masak <span>Apa?</span></a>
+      <button id="menu-toggle" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="dapur.html">Dapur</a>
+        <a href="resep.html">Resep</a>
+        <a href="saran.html">Saran</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bagian wadah">
+    <h1>Saran dan masukan</h1>
+    <p>Punya resep yang ingin ditambahkan, atau menemukan bahan yang salah? Kirim lewat form di bawah.</p>
+
+    <form id="form-saran" class="form-saran" novalidate>
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" type="text" autocomplete="name" aria-describedby="galat-nama">
+      <span class="galat" id="galat-nama"></span>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" aria-describedby="galat-email">
+      <span class="galat" id="galat-email"></span>
+
+      <label for="saran">Saran</label>
+      <textarea id="saran" name="saran" aria-describedby="galat-saran"></textarea>
+      <span class="galat" id="galat-saran"></span>
+
+      <button class="tombol" type="submit">Kirim saran</button>
+      <p id="hasil-form" class="hasil-form" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah">
+      <p>&copy; 2026 Masak Apa? &mdash; tugas Pemrograman Web 1. &middot; <a href="sitemap.html">Peta Situs</a></p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/logika.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

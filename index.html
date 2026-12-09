@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masak Apa? | Beranda</title>
+  <meta name="description" content="Centang bahan yang ada di dapurmu, lihat resep apa yang bisa kamu masak sekarang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="situs">
+    <div class="wadah bar">
+      <a class="logo" href="index.html">Masak <span>Apa?</span></a>
+      <button id="menu-toggle" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="dapur.html">Dapur</a>
+        <a href="resep.html">Resep</a>
+        <a href="saran.html">Saran</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wadah hero-isi">
+        <div>
+          <h1>Punya bahan, bingung mau masak apa?</h1>
+          <p>Centang bahan yang ada di dapurmu. Masak Apa? akan menunjukkan resep yang bisa langsung dimasak, dan resep yang tinggal kurang satu-dua bahan.</p>
+          <div class="hero-tombol">
+            <a class="tombol" href="dapur.html">Mulai dari dapurku</a>
+            <a class="tombol tombol-sekunder" href="resep.html">Lihat semua resep</a>
+          </div>
+        </div>
+        <img class="hero-foto" src="images/nasi goreng.jpg" alt="Sepiring nasi goreng buatan rumah">
+      </div>
+    </section>
+
+    <section class="bagian wadah">
+      <h2>Cara pakai</h2>
+      <ol class="langkah-beranda">
+        <li><strong>1</strong>Buka halaman Dapur dan centang bahan yang kamu punya.</li>
+        <li><strong>2</strong>Lihat resep yang semua bahannya sudah lengkap.</li>
+        <li><strong>3</strong>Pilih resep, ikuti langkahnya, dan masak.</li>
+      </ol>
+    </section>
+
+    <section class="bagian wadah">
+      <h2>Resep yang sering dicari</h2>
+      <div id="contoh" class="grid" style="margin-top: 1.25rem;"></div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah">
+      <p>&copy; 2026 Masak Apa? &mdash; tugas Pemrograman Web 1. &middot; <a href="sitemap.html">Peta Situs</a></p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/logika.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

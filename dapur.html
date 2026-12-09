@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dapur | Masak Apa?</title>
+  <meta name="description" content="Centang bahan yang kamu punya dan lihat resep yang bisa dimasak.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="situs">
+    <div class="wadah bar">
+      <a class="logo" href="index.html">Masak <span>Apa?</span></a>
+      <button id="menu-toggle" class="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="dapur.html">Dapur</a>
+        <a href="resep.html">Resep</a>
+        <a href="saran.html">Saran</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bagian wadah">
+    <h1>Dapur kamu</h1>
+    <p>Centang bahan yang ada di dapur. Tidak perlu lengkap, resep yang kurang satu atau dua bahan tetap kami tampilkan.</p>
+    <p class="meta">Resep diurutkan dari yang paling banyak memakai bahanmu.</p>
+
+    <form id="form-bahan">
+      <div id="pilih-bahan" class="papan-bahan" role="group" aria-label="Bahan yang tersedia"></div>
+      <div class="aksi-bahan">
+        <button id="bersihkan" type="button" class="tombol tombol-sekunder">Bersihkan pilihan</button>
+        <p id="ringkasan" class="ringkasan" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div id="hasil"></div>
+
+    <noscript>
+      <p class="pesan-kosong">Halaman ini membutuhkan JavaScript untuk mencocokkan bahan dengan resep.</p>
+    </noscript>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah">
+      <p>&copy; 2026 Masak Apa? &mdash; tugas Pemrograman Web 1. &middot; <a href="sitemap.html">Peta Situs</a></p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/logika.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
