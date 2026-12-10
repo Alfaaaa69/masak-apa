@@ -26,6 +26,7 @@ const resep = [
       "Masak sebentar dengan api besar agar nasi tidak lembap, lalu sajikan."
     ],
     foto: "images/nasi goreng.jpg",
+    video: "https://www.youtube.com/watch?v=V8xOJVq43As",
   },
   {
     id: 2,
@@ -49,6 +50,7 @@ const resep = [
       "Masak satu menit lagi, lalu angkat."
     ],
     foto: "images/mie goreng1.avif",
+    video: "https://www.youtube.com/watch?v=o-u5BbWmxxY",
   },
   {
     id: 3,
@@ -74,6 +76,7 @@ const resep = [
       "Masukkan gula, garam, dan telur. Aduk rata dan masak sebentar."
     ],
     foto: "images/telur balado.webp",
+    video: "https://www.youtube.com/watch?v=dr_DaQczQWg",
   },
   {
     id: 4,
@@ -97,6 +100,7 @@ const resep = [
       "Angkat begitu kangkung layu agar tetap renyah."
     ],
     foto: "images/tumis kangkung.jpg",
+    video: "https://www.youtube.com/watch?v=hevXi1zbKgI",
   },
   {
     id: 5,
@@ -122,6 +126,7 @@ const resep = [
       "Sajikan sate dengan bumbu kacang dan kecap."
     ],
     foto: "images/sate ayam.jpg",
+    video: "https://www.youtube.com/watch?v=74Du4Efv6KU",
   },
   {
     id: 6,
@@ -144,6 +149,7 @@ const resep = [
       "Tiriskan dan sajikan selagi hangat."
     ],
     foto: "images/pisang goreng.webp",
+    video: "https://www.youtube.com/watch?v=I9bgycGQzKQ",
   },
   {
     id: 7,
@@ -168,6 +174,7 @@ const resep = [
       "Masukkan tempe, aduk rata sampai bumbu meresap."
     ],
     foto: "images/tempe orek1.webp",
+    video: "https://www.youtube.com/watch?v=I1mgP20o730",
   },
   {
     id: 8,
@@ -192,6 +199,7 @@ const resep = [
       "Taburi daun bawang sebelum diangkat."
     ],
     foto: "images/sup ayam.webp",
+    video: "https://www.youtube.com/watch?v=IzsIZ4CwyXs",
   },
   {
     id: 9,
@@ -215,6 +223,7 @@ const resep = [
       "Goreng sampai keemasan, tiriskan."
     ],
     foto: "images/perkedel.webp",
+    video: "https://www.youtube.com/watch?v=Zk-TgWBPWVg",
   },
   {
     id: 10,
@@ -235,6 +244,7 @@ const resep = [
       "Tuang ke gelas berisi es batu dan sajikan."
     ],
     foto: "images/es teh manis.jpeg",
+    video: "https://www.youtube.com/watch?v=fpgjX5X5rSY",
   },
   {
     id: 11,
@@ -254,6 +264,7 @@ const resep = [
       "Saring dan sajikan hangat."
     ],
     foto: "images/wedang jahe.avif",
+    video: "https://www.youtube.com/watch?v=hqpCxKsvO78",
   },
   {
     id: 12,
@@ -278,5 +289,6 @@ const resep = [
       "Aduk sesekali sampai kuah menyusut dan daging empuk."
     ],
     foto: "images/rendang1.jpeg",
+    video: "https://www.youtube.com/watch?v=DMcFqtm1lfY",
   }
 ];

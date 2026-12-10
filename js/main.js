@@ -202,6 +202,14 @@ function mulaiDetail() {
     ? `<img class="detail-foto" src="${r.foto}" alt="Foto ${r.nama}">`
     : `<div class="detail-foto" role="img" aria-label="Ilustrasi warna untuk ${r.nama}"></div>`;
 
+  const videoId = r.video && (r.video.match(/(?:v=|youtu\.be\/)([\w-]{11})/) || [])[1];
+  const video = videoId
+    ? `<a class="video-kartu" href="${r.video}" target="_blank" rel="noopener" aria-label="Tonton video ${r.nama} di YouTube">
+         <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="" loading="lazy">
+         <span>Tonton video</span>
+       </a>`
+    : "";
+
   document.title = `${r.nama} | Masak Apa?`;
   wadah.innerHTML = `
     <p><a href="resep.html">&larr; Kembali ke daftar resep</a></p>
@@ -211,6 +219,7 @@ function mulaiDetail() {
         <span class="label">${r.jenis}</span>
         <h1>${r.nama}</h1>
         <p class="meta">${r.porsi} porsi &middot; ${r.waktu} menit &middot; Tingkat ${r.tingkat}</p>
+        ${video}
         <h2>Langkah memasak</h2>
         <ol class="langkah-masak">${r.langkah.map(l => `<li>${l}</li>`).join("")}</ol>
       </div>
